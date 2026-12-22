@@ -1,0 +1,33 @@
+{
+ "n": 3834,
+ "name": "Visual Communication Guide",
+ "function": "interactive guide to libras & visual signs good practices with examples and frequently asked questions",
+ "palette": "#a78bfa",
+ "layout": "split",
+ "port": 38340,
+ "defaults": [
+  14.0,
+  41.0,
+  20.0,
+  10.0
+ ],
+ "result": [
+  574.0,
+  44.0,
+  0.71,
+  9.57
+ ],
+ "inputs": [
+  "Guide topics",
+  "Minutes per topic",
+  "Frequently asked questions",
+  "Worked examples"
+ ],
+ "outputs": [
+  "Reading time (min)",
+  "Topics + FAQs + examples",
+  "Examples per topic",
+  "Reading time (hours)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"22\" width=\"40\" height=\"52\" rx=\"5\" fill=\"#a78bfa\"/><rect x=\"64\" y=\"40\" width=\"40\" height=\"52\" rx=\"5\" fill=\"#a78bfa\" opacity=\".65\"/><path d=\"M24 96 H96\" stroke=\"#a78bfa\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
